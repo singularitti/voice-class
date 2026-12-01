@@ -98,6 +98,7 @@ h3 { font-size: 1.05rem; margin: 28px 0 10px; }
 }
 
 .sizes { border: 0; padding: 0; margin: 0 0 28px; min-width: 0; }
+.guide-picker { margin: 20px 0 0; }
 .sizes legend {
   padding: 0;
   margin-bottom: 10px;

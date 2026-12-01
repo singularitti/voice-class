@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Voice Class Quiz</title>
-  <meta name="description" content="A randomized practice quiz for Vocal Technique, Chapters 1–8.">
+  <meta name="description" content="Practice both Voice Class study guides with randomized questions and answer explanations.">
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎼</text></svg>">
   <link rel="stylesheet" href="style.css">
@@ -15,8 +15,15 @@
   <main class="card" id="app" aria-live="polite">
 
     <section id="screen-start" class="screen">
-      <p class="eyebrow">Vocal Technique · Chapters 1–8</p>
+      <p class="eyebrow">Vocal Technique</p>
       <h1>Voice Class Quiz</h1>
+      <fieldset class="sizes guide-picker">
+        <legend>Study guide</legend>
+        <div class="size-options" id="guide-options">
+          <label class="size"><input type="radio" name="guide" value="1" checked><span>Guide 1 · Chapters 1–8</span></label>
+          <label class="size"><input type="radio" name="guide" value="2"><span>Guide 2 · Weeks 6–9</span></label>
+        </div>
+      </fieldset>
       <p class="lede">Questions are drawn at random from a bank of <span id="bank-size">300</span>. Answer options are
         reshuffled every time.</p>
       <ul class="units" id="unit-list"></ul>
@@ -83,10 +90,10 @@
     </section>
 
   </main>
-  <footer class="foot">Based on Davids &amp; LaTour, <em>Vocal Technique</em> (2nd ed.) and the class study guide.
+  <footer class="foot">Based on the class study guides and Davids &amp; LaTour, <em>Vocal Technique</em> (2nd ed.).
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=guide2"></script>
 </body>
 
 </html>

@@ -1,0 +1,1342 @@
+[
+  {
+    "unit": "Intonation & Listening",
+    "questions": [
+      {
+        "q": "A singer lands just below the requested note. Which part of the performance would a pitch correction change?",
+        "correct": "Intonation",
+        "distractors": [
+          "Diction",
+          "Dynamics",
+          "Tone color"
+        ],
+        "explain": "Intonation describes how closely the sung pitch agrees with the intended pitch.",
+        "explainZh": "目标音是判断依据。唱得偏低，首先要修正的是音高准确度（intonation）。",
+        "guideItems": [1],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which listening task checks horizontal intonation?",
+        "correct": "Compare a sung note with the note just before it.",
+        "distractors": [
+          "Compare the notes two sections are holding together.",
+          "Compare the loudness of two entries.",
+          "Compare two pronunciations of the same vowel."
+        ],
+        "explain": "Horizontal intonation concerns the distances between successive pitches in a melody.",
+        "explainZh": "水平音准听的是旋律中前后两个音之间的距离，也就是音程。",
+        "guideItems": [3, 21, 96],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A quartet holds the final chord while one singer adjusts a pitch to fit the other three. What is the singer checking?",
+        "correct": "Vertical intonation",
+        "distractors": [
+          "Horizontal intonation",
+          "Dynamic balance",
+          "Vowel uniformity"
+        ],
+        "explain": "The singer is checking the pitch relationship between notes sounding at the same time.",
+        "explainZh": "四个声部同时发声，歌者在听自己与其他声部的音高关系，这是纵向音准。",
+        "guideItems": [4, 13, 25],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Why can a recording of your own voice sound unfamiliar even when you sang the intended notes?",
+        "correct": "You normally hear some of your voice through bone conduction.",
+        "distractors": [
+          "You normally hear the entire sound through the bones alone.",
+          "A recording omits the airborne part of your original sound.",
+          "Your vocal folds vibrate at a new rate during playback."
+        ],
+        "explain": "As you sing you hear both air-conducted sound and vibrations transmitted through your body. Playback reaches you chiefly through the air.",
+        "explainZh": "唱歌时既有空气传声，也有经骨骼传来的振动。听回放时主要经空气传声，听到的音色因此可能不同。",
+        "guideItems": [12],
+        "difficulty": "easy"
+      },
+      {
+        "q": "When first learning a wide upward leap, which practice step helps locate the upper pitch?",
+        "correct": "Slide slowly from the lower note to the target.",
+        "distractors": [
+          "Sing the lower pitch longer without sounding the target.",
+          "Repeat the rhythm of the leap several times on one pitch.",
+          "Rehearse just the attack on the upper pitch in isolation."
+        ],
+        "explain": "The slide lets you hear the route to the target before you practice landing on it directly.",
+        "explainZh": "先滑向目标音可以听清要到哪里，随后再练习从起音直接跳到目标音。",
+        "guideItems": [14],
+        "difficulty": "easy"
+      },
+      {
+        "q": "What should a singer keep doing after a choir chord has begun?",
+        "correct": "Listen across the ensemble and adjust pitch as needed.",
+        "distractors": [
+          "Keep listening only to the pitch of the first entrance.",
+          "Judge the tuning by the conductor's beat pattern.",
+          "Judge the tuning by the loudness of the nearest voice."
+        ],
+        "explain": "A sustained chord still depends on singers hearing one another and adjusting while it sounds.",
+        "explainZh": "和弦起音以后仍可能出现音高偏移，持续听其他声部才能及时微调。",
+        "guideItems": [4, 88],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A student hears which of two pitches is higher but sometimes sings the higher one flat. What else does the guide suggest checking?",
+        "correct": "Breath coordination during singing",
+        "distractors": [
+          "The length of the cutoff once the pitch has ended",
+          "The balance between sections in an unaccompanied solo",
+          "The student's recognition of the rhythm on the page"
+        ],
+        "explain": "Accurate listening and accurate vocal production are different tasks. Breath coordination can affect the pitch a singer produces.",
+        "explainZh": "能听出高低和能准确唱出是两件事。先听得准却唱低时，可检查气息协调。",
+        "guideItems": [2, 79, 80],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Every section is singing one long note. Halfway through, the altos drift sharp against the basses. Which repeat would isolate the problem?",
+        "correct": "Have both sections sustain the notes together and listen for the drift.",
+        "distractors": [
+          "Have each section sing the next melodic leap on its own.",
+          "Have everyone speak the text in rhythm.",
+          "Have each section compare the timing of its release."
+        ],
+        "explain": "The mismatch develops between simultaneous notes. Repeating the sustained pair recreates the pitch relationship that needs work.",
+        "explainZh": "偏差出现在同时持续的两个声部之间。把这两个长音放在一起重唱，最容易听见音高从何时开始偏移。",
+        "guideItems": [4, 13, 88],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In a solo with no accompaniment, the first note is right, but the leap to the second note is too small. Which rehearsal plan targets that error?",
+        "correct": "Keep the first pitch fixed, slide to the target, then sing the leap cleanly.",
+        "distractors": [
+          "Hold the second note with a partner and match the partner's volume.",
+          "Sing both pitches on the same dynamic and compare their vowels.",
+          "Sing the rhythm on the first note and shorten the second note."
+        ],
+        "explain": "The interval within the melody is too small. Starting from the same pitch lets the singer practice the intended distance.",
+        "explainZh": "起音已经准确，问题在于横向音程偏小。固定起音，先滑到目标，再去掉滑音，才能检验这个跳进。",
+        "guideItems": [3, 14],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In the first take of a unison line, the last note is flat. In the second take the singer increases the volume, but the last note is flat by the same amount. What does the comparison tell you?",
+        "correct": "Increasing volume alone did not correct that pitch.",
+        "distractors": [
+          "The intended last note should be sung louder still.",
+          "The final vowel must be the source of the pitch error.",
+          "The singer could not hear the intended last note."
+        ],
+        "explain": "The louder take still misses the target. These observations do not establish a hearing or vowel problem.",
+        "explainZh": "第二次虽然更响，末音仍偏低。这个比较只能说明单纯增大音量没有纠正偏差。",
+        "guideItems": [2, 79],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer says, 'The recording sounds like a different person, so I must have sung out of tune.' Which check addresses that conclusion?",
+        "correct": "Compare the recorded pitches with the intended notes.",
+        "distractors": [
+          "Compare the recorded loudness with the singer's speaking volume.",
+          "Compare the singer's jaw opening in the two listening conditions.",
+          "Compare the recorded tone color with the singer's internal impression."
+        ],
+        "explain": "An unfamiliar tone color is expected when listening from outside. Pitch accuracy can be checked against the intended notes.",
+        "explainZh": "回放音色陌生可能来自传声途径。要判断是否跑调，应把录下的音高与目标音对照。",
+        "guideItems": [1, 12],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A partner holds a harmony note while you sing a melody. First your upward leap falls short. On the repeat you land correctly, then drift against the held harmony. In what order do the tuning problems occur?",
+        "correct": "Horizontal, then vertical",
+        "distractors": [
+          "Vertical, then horizontal",
+          "Horizontal both times",
+          "Vertical both times"
+        ],
+        "explain": "The leap tests the distance between successive melody notes. The held harmony tests the fit of simultaneous notes.",
+        "explainZh": "先是旋律跳进的音程不准，属于横向音准。落音之后才与同时持续的和声音高产生偏差，属于纵向音准。",
+        "guideItems": [3, 4, 13],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer hears that the ending is flat and can sing the last note accurately in isolation. It sags when the airflow becomes uneven late in the phrase. Which change is most directly supported?",
+        "correct": "Repeat the phrase while keeping airflow steady through the last note.",
+        "distractors": [
+          "Practice identifying the last note by ear without repeating the phrase.",
+          "Move the last consonant earlier while keeping the same airflow.",
+          "Sing each repetition louder while keeping the same airflow."
+        ],
+        "explain": "The singer can hear and produce the note. In this phrase, the pitch change coincides with a loss of steady breath support.",
+        "explainZh": "单唱末音时已经能听准、唱准，偏低发生在乐句结尾气流变乱时，因此应在整句中练习把气息维持到末音。",
+        "guideItems": [2, 80, 86],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In a trio's recording, all three parts begin in tune, but one note gradually moves away from the chord. Which observation would best show that the next take improved the tuning?",
+        "correct": "The pitch relationship stays steady until the chord is released.",
+        "distractors": [
+          "The three singers release their notes at exactly the same instant.",
+          "The softest part is easier to hear at the start of the chord.",
+          "The vowel color matches more closely at the initial attack."
+        ],
+        "explain": "The error emerged after the attack. An improvement must be audible in the pitch relationship throughout the held chord.",
+        "explainZh": "原先的偏差发生在起音之后，判断改善应听和弦持续期间各音高的关系能否保持到收音。",
+        "guideItems": [4, 25, 88],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Voice Classification & Tessitura",
+    "questions": [
+      {
+        "q": "Which mark on a range chart would tell a director the most about a singer's tessitura?",
+        "correct": "A band of pitches the singer can sustain comfortably",
+        "distractors": [
+          "A dot for the highest pitch the singer has reached",
+          "A dot for the lowest pitch the singer has reached",
+          "A line joining the two extreme pitches"
+        ],
+        "explain": "Tessitura identifies where singing feels comfortable over a passage. The endpoints describe range.",
+        "explainZh": "Tessitura 是能较长时间舒适演唱的音区。音域（range）的两个端点只记录能唱到的最高音和最低音。",
+        "guideItems": [5, 6, 17, 22, 78],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which pair describes qualities a teacher can listen for when classifying a voice?",
+        "correct": "Tone color and vocal weight",
+        "distractors": [
+          "Tempo and meter",
+          "Consonant length and word stress",
+          "Phrase length and note values"
+        ],
+        "explain": "Timbre is the voice's characteristic color. Vocal weight describes how light or heavy it sounds. Both inform classification.",
+        "explainZh": "音色（timbre）指声音的色彩，声音分量（vocal weight）指听感上的轻重。两者都是判断声种的依据。",
+        "guideItems": [11, 90],
+        "difficulty": "easy"
+      },
+      {
+        "q": "An untrained adult man assumes a low speaking voice makes him a bass. Which voice type does the guide say a director is more likely to encounter in this population?",
+        "correct": "Baritone",
+        "distractors": [
+          "Tenor",
+          "Bass",
+          "Countertenor"
+        ],
+        "explain": "The guide identifies baritone as the most common type in this group. An individual singer still needs an individual assessment.",
+        "explainZh": "按提纲的表述，这一群体最常见的是男中音（baritone）。判断个人声种还要听本人演唱。",
+        "guideItems": [7, 15],
+        "difficulty": "easy"
+      },
+      {
+        "q": "What should guide a director's first decision about a new singer's choir section?",
+        "correct": "Where the singer can sustain the part comfortably",
+        "distractors": [
+          "Which section has the fewest people this term",
+          "Which section contains the most experienced singers",
+          "Where the singer's highest note would be easiest to hear"
+        ],
+        "explain": "A workable section assignment protects vocal health by taking the singer's comfortable tessitura into account.",
+        "explainZh": "分声部要先看长期唱这个声部是否舒适，以此保护嗓音。",
+        "guideItems": [18, 78],
+        "difficulty": "easy"
+      },
+      {
+        "q": "For a contemporary commercial song, which feature deserves particular attention when choosing a singer?",
+        "correct": "How the singer's vocal quality fits the style",
+        "distractors": [
+          "How closely the singer's label matches an operatic category",
+          "How many different voice-type labels the singer has been given",
+          "How high the singer can go in a scale exercise"
+        ],
+        "explain": "The guide gives vocal quality and stylistic fit greater emphasis than formal classification in this setting.",
+        "explainZh": "在流行等商业演唱中，提纲更看重演唱音质与作品风格是否相合。",
+        "guideItems": [16],
+        "difficulty": "easy"
+      },
+      {
+        "q": "When does it make sense to revisit a student's earlier voice classification?",
+        "correct": "When training changes the singer's comfortable range and tone",
+        "distractors": [
+          "When the choir needs to fill a different section for one concert",
+          "When the singer reaches one unusually high note in a warm-up",
+          "When the singer's next song is printed in a different key"
+        ],
+        "explain": "Vocal characteristics can develop with training. A classification can be reassessed as those characteristics change.",
+        "explainZh": "训练会改变舒适音区和声音表现，出现这些变化时可以重新评估声种。",
+        "guideItems": [78, 90],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Two audition pieces have the same lowest and highest notes. One stays near the upper limit for entire phrases, and the other touches it once. What should a singer compare to judge the demand created by that difference?",
+        "correct": "How much of each piece lies in the singer's comfortable tessitura",
+        "distractors": [
+          "How easily the top note of each piece can be touched once in a scale",
+          "How wide the largest single leap is in each piece",
+          "Whether each piece begins and ends inside the comfortable range"
+        ],
+        "explain": "Identical endpoints can conceal very different demands. Sustaining whole phrases near an extreme is different from touching it once.",
+        "explainZh": "两首曲子的音域相同，但音符停留的位置和时间不同。判断哪首容易，要看有多少乐句落在歌者的舒适音区。",
+        "guideItems": [6, 17, 72, 78, 99],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A choir needs another bass. A new member can touch the lowest note, but the rest of the bass line is tiring and the baritone line feels easy. What should the director do?",
+        "correct": "Place the singer on the comfortable line and address balance separately.",
+        "distractors": [
+          "Use the lowest note of the audition to settle the assignment.",
+          "Use the number of empty chairs to settle the assignment.",
+          "Keep the singer on bass and judge comfort only by the first note."
+        ],
+        "explain": "One reachable note says little about a whole rehearsal. Section placement should favor sustainable singing.",
+        "explainZh": "能碰到一个低音，并不代表能舒适地唱完整个低声部。这里应按可持续演唱的音区安排。",
+        "guideItems": [5, 18, 78],
+        "difficulty": "hard"
+      },
+      {
+        "q": "Two singers reach the same high and low notes. Their middle ranges sound different in color and weight. Which evidence would most improve a classification decision?",
+        "correct": "How each voice sounds and feels across sustained phrases",
+        "distractors": [
+          "The two extreme notes measured again at the same tempo",
+          "The loudest note each singer can produce in one attempt",
+          "The section label on each singer's last concert program"
+        ],
+        "explain": "Sustained phrases reveal comfortable tessitura and give the teacher time to hear timbre and weight together.",
+        "explainZh": "持续乐句既能显示舒适音区，也便于同时听辨音色和分量，比再测一次相同的音域端点更有判断价值。",
+        "guideItems": [5, 11, 78, 90],
+        "difficulty": "hard"
+      },
+      {
+        "q": "An arranger hears a singer whose sound suits a pop verse, although the singer's classical label differs from the previous soloist's. What is the best next step?",
+        "correct": "Hear the verse in a comfortable key to judge the stylistic fit.",
+        "distractors": [
+          "First compare both singers on a high scale to settle the casting.",
+          "Match the former soloist's classical voice type before choosing a key.",
+          "Use the printed key to assign a classical label and cast by that label."
+        ],
+        "explain": "Hearing the verse tests stylistic fit directly, while using a comfortable key respects the singer's tessitura.",
+        "explainZh": "用舒适的调演唱实际段落，才能同时检验风格是否合适、音区是否自在。",
+        "guideItems": [16, 17, 18],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A director assumes a newcomer is a baritone because that is the most common type in his group. What observation could justify a different placement?",
+        "correct": "His comfortable tessitura and timbre fit another part.",
+        "distractors": [
+          "His voice briefly touches the lowest note of a different part.",
+          "His speaking voice sounds lower over the rehearsal microphone.",
+          "He can produce one unusually high note using extra effort."
+        ],
+        "explain": "A group tendency cannot classify one voice. Individual tessitura and timbre give the director relevant evidence.",
+        "explainZh": "群体中常见的声种不能直接当作个人结论。个人舒适音区和音色可以支持不同的分部安排。",
+        "guideItems": [11, 15, 18, 90],
+        "difficulty": "hard"
+      },
+      {
+        "q": "After a year of training, a singer reports that longer phrases now feel easiest higher up. Which follow-up would best test whether the former label still fits?",
+        "correct": "Compare comfort, color, and weight in several passages across the range.",
+        "distractors": [
+          "Keep only the highest pitch from a single new scale.",
+          "Compare the current and former rehearsal schedules.",
+          "Ask whether the ensemble needs the former voice type this year."
+        ],
+        "explain": "A change in comfort warrants reassessment across passages. Several vocal characteristics together support a classification.",
+        "explainZh": "舒适音区发生变化时，应在多段乐句中重新听音色、分量并确认舒适度，再判断原分类是否合适。",
+        "guideItems": [5, 11, 78, 90],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Choral Blend & Balance",
+    "questions": [
+      {
+        "q": "The pitches in a chord are correct, but the basses cover the tune. Which aspect of the ensemble sound needs attention?",
+        "correct": "Balance",
+        "distractors": [
+          "Intonation",
+          "Tempo",
+          "Elision"
+        ],
+        "explain": "Balance concerns the relative prominence of the parts. Here the listener cannot hear the tune clearly over the basses.",
+        "explainZh": "音高已经准确，问题是旋律被低声部盖住。各声部相对的音量和突出程度属于平衡（balance）。",
+        "guideItems": [62, 81, 91],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Different singers pronounce the sustained word 'day' differently. What would most directly help the section blend?",
+        "correct": "Agree on the vowel sound to sustain.",
+        "distractors": [
+          "Agree on a starting breath count.",
+          "Agree on how loudly to sing the final note.",
+          "Agree on where to stand in the section."
+        ],
+        "explain": "Listeners hear the vowel for most of a sustained word. A common vowel helps separate voices sound unified.",
+        "explainZh": "长音上听众听到的主要是元音。统一延长的元音，可以使声部的音色更融合。",
+        "guideItems": [10, 63],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which rehearsal comment asks the choir to work on color?",
+        "correct": "'Hear how bright or dark this sustained vowel sounds.'",
+        "distractors": [
+          "'Let the melody come through the accompaniment.'",
+          "'Check the pitch of the top note against the bass.'",
+          "'Watch for the cutoff on beat four.'"
+        ],
+        "explain": "Color describes tone quality. The other comments address balance, tuning, or timing.",
+        "explainZh": "Color 指音色。其余指令分别针对声部平衡、音准和收音时间。",
+        "guideItems": [10, 81, 91],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which singer can contribute to a blended chord?",
+        "correct": "A singer who keeps a free tone while listening and adjusting to the group",
+        "distractors": [
+          "Only a singer whose natural voice matches the section leader's",
+          "Only a singer whose sound disappears in a recording of the section",
+          "Only a singer with the same voice type as everyone else on the chord"
+        ],
+        "explain": "Blend allows distinct, healthy voices to form a unified ensemble sound.",
+        "explainZh": "合唱融合允许每个人保有健康自然的声音，同时通过倾听和调整形成统一的整体。",
+        "guideItems": [8, 9, 23, 61],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A choir is marking up an assessment sheet. Which proposed blend criterion goes beyond the guide's list of essential elements?",
+        "correct": "Uniformity of vibrato",
+        "distractors": [
+          "Balance among sections",
+          "Color of the ensemble sound",
+          "Intonation of the chord"
+        ],
+        "explain": "Color, balance, and intonation are named elements in the guide. Its list does not require every singer to use the same vibrato.",
+        "explainZh": "在提纲列出的这四个选项中，音色、平衡、音准属于融合要素，颤音是应排除的一项。",
+        "guideItems": [62, 91],
+        "difficulty": "easy"
+      },
+      {
+        "q": "What can a director use before the first piece to establish a common vowel and tune a chord?",
+        "correct": "A shared ensemble warm-up",
+        "distractors": [
+          "A range test for one soloist",
+          "A silent reading of the concert program",
+          "A vote on section seating"
+        ],
+        "explain": "Warm-ups can train ensemble listening and vowel agreement while helping the choir prepare to sing.",
+        "explainZh": "合唱热身时可以共同延长同一元音并听和弦，同时练习融合和音准。",
+        "guideItems": [10, 59, 63],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A choir holds one pitch on the word 'home.' The pitch and volume match, but half the singers sustain a noticeably different vowel. What should the conductor rehearse first?",
+        "correct": "Speak the intended vowel together, then sustain it on the pitch.",
+        "distractors": [
+          "Have the back row sing more softly on its current vowel.",
+          "Tune the same pitch again while keeping the vowels as they were.",
+          "Ask the choir to shorten the closing consonant together."
+        ],
+        "explain": "The remaining difference is audible in the vowel. Matching the sustained sound addresses the source of the color difference.",
+        "explainZh": "音高和音量都一致时，听到的差异来自元音。先确认要延长的元音，再用同一个音高唱出来。",
+        "guideItems": [10, 63, 81],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A choir's vowels match and its chord is in tune. The inner harmony hides the text of the melody. Which change would let you test the balance without changing the tuning exercise?",
+        "correct": "Repeat the chord with the inner voices a little softer.",
+        "distractors": [
+          "Repeat it with a new vowel throughout the choir.",
+          "Repeat only the melodic leaps before the chord.",
+          "Repeat it after moving every voice up a semitone."
+        ],
+        "explain": "Changing the relative level of the inner voices tests whether they were masking the melody.",
+        "explainZh": "只降低内声部的相对音量，就能检验旋律是否因为声部平衡而被掩盖。",
+        "guideItems": [62, 66, 81],
+        "difficulty": "hard"
+      },
+      {
+        "q": "The singers produce a uniform sound only by gripping their throats to imitate one dark voice. Which instruction best preserves the musical goal?",
+        "correct": "Return to an easy tone, then match the vowel and rebalance the parts.",
+        "distractors": [
+          "Keep the copied color and shorten every sustained note.",
+          "Keep the throat position and bring the quietest singers forward.",
+          "Have each part copy a different dark voice before combining them."
+        ],
+        "explain": "Modern choral pedagogy seeks blend with healthy individual production. Shared vowels and balance give the group concrete ways to work on unity.",
+        "explainZh": "现代合唱教学同时要求融合与健康发声。先恢复自在的发声，再通过元音和声部平衡来统一声音。",
+        "guideItems": [8, 9, 10, 61, 62],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In one take, sopranos cover the other sections. In a second take, everyone is audible but the held pitches clash. Which pair of rehearsal goals fits the takes in order?",
+        "correct": "Balance, then vertical intonation",
+        "distractors": [
+          "Vertical intonation, then balance",
+          "Vowel uniformity, then legato",
+          "Legato, then vowel uniformity"
+        ],
+        "explain": "The first recording reveals unequal prominence. The second reveals a pitch mismatch between parts sounding together.",
+        "explainZh": "第一遍是某个声部过于突出，第二遍才是同时发声的音彼此不准，两遍应分别调整平衡和纵向音准。",
+        "guideItems": [4, 13, 62, 81],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer can hear a distinct alto color inside a unified, well-tuned chord. A classmate takes that as proof of poor blend. Which response fits the guide?",
+        "correct": "Recognizable individual color can coexist with a unified chord.",
+        "distractors": [
+          "A unified chord requires every singer to have the same vocal weight.",
+          "The only reliable blend test is whether one can identify the altos.",
+          "A chord is blended whenever no individual voice can be heard."
+        ],
+        "explain": "The musical goal is ensemble unity. Healthy individual voices can retain their own qualities while contributing to it.",
+        "explainZh": "目标是听见统一的和弦。能辨出女低声部的音色，并不能单独证明合唱没有融合。",
+        "guideItems": [8, 9, 23, 61],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In two takes, all sections are equally audible. The second take sounds more unified after the singers agree on a vowel. What accounts for the difference?",
+        "correct": "Vowel agreement changed the blend even with balance held constant.",
+        "distractors": [
+          "Equal audibility guarantees equal blend in both takes.",
+          "Agreeing on the vowel establishes that the first take was out of tune.",
+          "A change of vowel shows that the section assignments were incorrect."
+        ],
+        "explain": "Balance was already alike. The changed vowel quality provides a separate reason for the improvement in blend.",
+        "explainZh": "两遍的声部平衡相同，第二遍只统一了元音却听起来更融合，说明元音也独立影响整体声音。",
+        "guideItems": [10, 63, 81],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Legato, Diction & Expression",
+    "questions": [
+      {
+        "q": "A score asks for a connected line across several syllables. Which marking describes that sound?",
+        "correct": "Legato",
+        "distractors": [
+          "Melisma",
+          "Accent",
+          "Staccato"
+        ],
+        "explain": "Legato describes how sounds connect across the line. A syllable change can occur within that connection.",
+        "explainZh": "Legato 指声音连贯。即使歌词换了音节，歌声仍可以连接。",
+        "guideItems": [19, 24, 64, 97],
+        "difficulty": "easy"
+      },
+      {
+        "q": "In 'lean on,' the final /n/ of 'lean' is carried directly into the vowel of 'on.' What is that connection called in the guide?",
+        "correct": "Elision",
+        "distractors": [
+          "Melisma",
+          "Vibrato",
+          "Crescendo"
+        ],
+        "explain": "The consonant belongs to the first written word and links into the vowel that starts the next.",
+        "explainZh": "前一词词尾的 /n/ 直接接到后一词开头的元音，这就是提纲所说的 elision（连音）。",
+        "guideItems": [20],
+        "difficulty": "easy"
+      },
+      {
+        "q": "In which line is the syllable 'oh' sung as a melisma?",
+        "correct": "It moves through five written notes.",
+        "distractors": [
+          "It stays on one note for five beats.",
+          "It is spoken once before five rests.",
+          "It is repeated as five new syllables on one pitch."
+        ],
+        "explain": "A melisma assigns several notes to one syllable. Simply holding one note longer does not create one.",
+        "explainZh": "花唱（melisma）是一个音节上唱多个音。单个音拖长五拍，仍只有一个音。",
+        "guideItems": [65, 98],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A score asks for a gradual build from soft to loud on one held note. Which skill does this test?",
+        "correct": "Dynamic control",
+        "distractors": [
+          "Horizontal intonation",
+          "Elision",
+          "Range extension"
+        ],
+        "explain": "The written change is in volume while the note stays the same.",
+        "explainZh": "音高没变，要求改变的是音量，因此考的是力度控制。",
+        "guideItems": [66],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which part of a sung word usually carries the sustained sound between brief consonants?",
+        "correct": "The vowel",
+        "distractors": [
+          "The final stop consonant",
+          "The written word boundary",
+          "The moment before the onset"
+        ],
+        "explain": "A sustained vowel and efficiently timed consonants let the text remain clear within a connected line.",
+        "explainZh": "连贯的歌声主要由元音承载。辅音清楚而简短，才不容易把乐句切断。",
+        "guideItems": [19, 64],
+        "difficulty": "easy"
+      },
+      {
+        "q": "While the words change in a legato phrase, what should continue across them?",
+        "correct": "Coordinated airflow and resonance",
+        "distractors": [
+          "One unchanging vowel shape",
+          "The first consonant of each word",
+          "An identical dynamic on every note"
+        ],
+        "explain": "The connection comes from the ongoing breath and resonant line even as the singer articulates different words.",
+        "explainZh": "歌词可以有不同的元音和力度，连贯性来自持续协调的气流与共鸣。",
+        "guideItems": [19, 64, 86],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A choir can sing a phrase smoothly on a vowel. When the text returns, long, heavy consonants break it into pieces. Which revision best preserves both text and line?",
+        "correct": "Make the consonants brief and carry the line on the vowels.",
+        "distractors": [
+          "Give each consonant the full length of the vowel it precedes.",
+          "Take a fresh breath before each consonant to clarify the text.",
+          "Keep the vowel-only version and leave the consonants out."
+        ],
+        "explain": "The vowel-only repetition shows that the choir can connect the line. Efficient consonants preserve diction while restoring that connection.",
+        "explainZh": "唱元音时已经连贯，说明中断发生在咬字时。缩短沉重的辅音并保留清楚的发音，可以兼顾歌词和连贯性。",
+        "guideItems": [19, 64],
+        "difficulty": "hard"
+      },
+      {
+        "q": "The phrase 'turn away' has no breath mark between the words. Which treatment uses elision?",
+        "correct": "Carry the final /n/ directly into the opening vowel of 'away.'",
+        "distractors": [
+          "Hold the /n/, release it, and leave a gap before 'away.'",
+          "Drop the /n/ and begin 'away' after a silent beat.",
+          "Repeat the /n/ as a new syllable before starting 'away.'"
+        ],
+        "explain": "The word boundary stays intelligible when the final consonant moves directly into the next vowel.",
+        "explainZh": "把 turn 结尾的 /n/ 直接接到 away 的起始元音，既保留辅音，又避免两词之间出现空隙。",
+        "guideItems": [20, 64],
+        "difficulty": "hard"
+      },
+      {
+        "q": "One phrase has four notes on the single word 'stay.' Another has four syllables on four smoothly connected notes. What can you infer from that description?",
+        "correct": "The first is melismatic and the second is legato.",
+        "distractors": [
+          "Both are melismatic because each has four notes.",
+          "Only the first can be sung legato.",
+          "The second uses elision at every change of pitch."
+        ],
+        "explain": "Melisma concerns the number of notes per syllable. Legato concerns the connection between sounds. A melisma can itself be sung legato.",
+        "explainZh": "判断 melisma 要数一个音节上有几个音，判断 legato 要听音是否连贯。因此花唱本身也可以唱得连贯。",
+        "guideItems": [24, 64, 65, 98],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer gives a convincing crescendo but speeds up each time. Which next take would show independent control of dynamics?",
+        "correct": "Grow louder while keeping the original pulse.",
+        "distractors": [
+          "Speed up again while keeping one volume.",
+          "Keep the original pulse while shortening the last note.",
+          "Change the vowel while keeping both pace and volume steady."
+        ],
+        "explain": "A crescendo asks for increasing loudness. A steady pulse lets the listener hear whether the singer can vary that dimension independently.",
+        "explainZh": "渐强要求增加音量。在保持原速度的前提下唱出渐强，才显示出力度可以独立控制。",
+        "guideItems": [66],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer joins every note smoothly but adds a fresh 'ah' syllable to each note of a six-note figure written on one syllable. Which correction addresses the notation?",
+        "correct": "Keep the original syllable through all six pitches.",
+        "distractors": [
+          "Add more separation between all six notes.",
+          "Keep the six syllables and make each one softer.",
+          "Hold the first pitch for the full six-note duration."
+        ],
+        "explain": "The missing feature is one syllable spanning several pitches. Smooth connections alone do not supply that text setting.",
+        "explainZh": "声音虽连贯，但乐谱写的是一个音节跨六个音。应保留这个音节，让音高依次变化。",
+        "guideItems": [24, 65, 98],
+        "difficulty": "hard"
+      },
+      {
+        "q": "In one take the consonants are clear but the line is choppy. In the next take the vowels connect, but a final /d/ vanishes before a new vowel. Which instruction addresses both takes?",
+        "correct": "Keep the vowel line moving and make a brief /d/ into the next vowel.",
+        "distractors": [
+          "Hold the /d/ until the next word has almost finished.",
+          "Separate the words with a breath so each onset is distinct.",
+          "Sustain the first vowel through the word boundary and leave out the /d/."
+        ],
+        "explain": "A brief linked consonant can identify the word and carry the singer into the following vowel without breaking the phrase.",
+        "explainZh": "短而清楚的 /d/ 能保留词义，又可直接接入下一个元音，让乐句持续向前。",
+        "guideItems": [19, 20, 64],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Adolescent Voice Change",
+    "questions": [
+      {
+        "q": "Which group of students can experience singing changes as the voice develops during puberty?",
+        "correct": "Both boys and girls",
+        "distractors": [
+          "Only boys whose speaking pitch has already dropped",
+          "Only girls who sing the lowest part",
+          "Only students who have started formal training"
+        ],
+        "explain": "The guide describes physical changes affecting singing in both male and female adolescents.",
+        "explainZh": "青春期的生理变化会影响男生和女生的演唱，开始受训与否不是这个变化的前提。",
+        "guideItems": [26],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which hormone does the guide associate with the marked vocal changes many boys experience at puberty?",
+        "correct": "Testosterone",
+        "distractors": [
+          "Insulin",
+          "Cortisol",
+          "Melatonin"
+        ],
+        "explain": "The guide singles out testosterone in its explanation of adolescent male voice change.",
+        "explainZh": "提纲把男生青春期明显的嗓音变化与睾酮（testosterone）联系起来。",
+        "guideItems": [37],
+        "difficulty": "easy"
+      },
+      {
+        "q": "In the guide's account of Cooksey's model, which stage should a teacher associate with the greatest vocal instability?",
+        "correct": "Midvoice IIA",
+        "distractors": [
+          "Midvoice I",
+          "Unchanged Voice",
+          "New Voice"
+        ],
+        "explain": "The class guide identifies Midvoice IIA as the usually most unstable stage in Cooksey's model.",
+        "explainZh": "按本课提纲对 Cooksey 模型的表述，通常最不稳定的是 Midvoice IIA 阶段。",
+        "guideItems": [36],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which upper-register options does the guide encourage boys to keep exploring during voice change?",
+        "correct": "Falsetto and head voice",
+        "distractors": [
+          "Only the heaviest chest tones",
+          "Only the notes of their speaking voice",
+          "Only the lowest notes of their range"
+        ],
+        "explain": "The guide encourages continued use of falsetto and head voice as part of singing during the change.",
+        "explainZh": "变声期仍可在舒适范围内探索假声（falsetto）和头声（head voice）。",
+        "guideItems": [27, 38],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which pair can occur temporarily while an adolescent voice changes?",
+        "correct": "Pitch cracks and a narrower usable range",
+        "distractors": [
+          "Pitch cracks and immediate settling into a final adult range",
+          "A narrower usable range and permanent loss of the top notes",
+          "An occasional register break and permanent loss of pitch perception"
+        ],
+        "explain": "Cracks, pitch instability, and a temporary reduction in range are all described in the guide.",
+        "explainZh": "提纲列出的暂时性表现包括破音、音高不稳定和可用音域变窄。",
+        "guideItems": [28, 39, 94],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A boy's voice has begun changing. Which description of his participation best fits the course?",
+        "correct": "He can keep singing in a comfortable part as his voice changes.",
+        "distractors": [
+          "He should wait for a final voice-type label before singing again.",
+          "He should sing only passages that reach his former highest note.",
+          "He should use his pre-change choir part for the whole transition."
+        ],
+        "explain": "The course encourages continued singing with expectations and part assignments suited to the changing voice.",
+        "explainZh": "变声期可以继续唱歌，曲目和声部要适合当下的舒适音区。",
+        "guideItems": [18, 27, 38, 94],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A student who sang the upper harmony last term now tires in that line but sings a lower harmony comfortably. What is the most appropriate decision for this concert?",
+        "correct": "Use the currently comfortable harmony and reassess as the voice develops.",
+        "distractors": [
+          "Use the former part because it documents the student's trained range.",
+          "Give a permanent adult classification on the basis of this one rehearsal.",
+          "Remove the student from all pitched singing until both parts feel alike."
+        ],
+        "explain": "The immediate need is a singable part. Temporary range change does not settle the singer's eventual adult classification.",
+        "explainZh": "本场演出先采用目前舒适的声部。变声期的暂时音域变化不足以决定成年后的声种。",
+        "guideItems": [18, 27, 39, 90],
+        "difficulty": "hard"
+      },
+      {
+        "q": "After one register crack, a teenager says, 'That proves I have ruined my voice.' Which response is supported by the observation?",
+        "correct": "An occasional crack can occur during development and does not by itself establish damage.",
+        "distractors": [
+          "A crack establishes the exact Cooksey stage even without a range assessment.",
+          "A crack establishes that the student's vocal technique has permanently deteriorated.",
+          "A crack establishes that the student's voice has reached its final adult range."
+        ],
+        "explain": "A temporary crack is among the changes covered in the guide. That event alone cannot justify any of the stronger conclusions.",
+        "explainZh": "偶尔破音是提纲列出的发育期现象。仅凭这一次表现，不能判定损伤、具体变声阶段或最终音域。",
+        "guideItems": [28, 39, 94],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A class is planning voice-change instruction. A girl reports a shift in her comfortable range, and a boy reports occasional pitch cracks. Whose experience belongs in the discussion?",
+        "correct": "Both students' experiences",
+        "distractors": [
+          "Only the boy's because the girl still sings high notes",
+          "Only the girl's because the boy can still sing between cracks",
+          "Neither student's until an adult voice type is established"
+        ],
+        "explain": "Adolescent development can affect singers of either sex, and it need not show up in exactly the same way.",
+        "explainZh": "男女生都可能经历变声，具体表现可以不同。这两种经历都适合在课上讨论。",
+        "guideItems": [26, 28, 39],
+        "difficulty": "hard"
+      },
+      {
+        "q": "During a changing-voice rehearsal, a boy can sing a short upper phrase comfortably in head voice but can reach it in chest voice only by pressing. Which choice fits the guide?",
+        "correct": "Use the comfortable upper register for that phrase.",
+        "distractors": [
+          "Make the pressed chest sound the model for the whole section.",
+          "Avoid all upper-register singing for the rest of the term.",
+          "Use the highest pressed note to determine his adult voice type."
+        ],
+        "explain": "The guide encourages head voice and falsetto during voice change and discourages unnecessary muscular tension.",
+        "explainZh": "上行乐句用头声能舒适完成，符合变声期保留上方声区活动、避免挤压的原则。",
+        "guideItems": [29, 38, 76],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A changing singer can manage a passage on Monday but loses the top notes on Friday. Which rehearsal record would best help a teacher choose next week's part?",
+        "correct": "Where sustained phrases felt comfortable on each rehearsal day",
+        "distractors": [
+          "The highest note reached in a single warm-up before the recent change",
+          "The pitch where the speaking voice happened to crack on Friday",
+          "The highest and lowest notes printed in last term's concert part"
+        ],
+        "explain": "When usable range fluctuates, repeated observations of current comfort are more informative for part placement than an old extreme.",
+        "explainZh": "可用音域波动时，记录每次排练中可持续、舒适的乐句位置，比分声部时只看过去的最高音更有用。",
+        "guideItems": [6, 18, 39],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A director hears unstable pitches during a boy's voice change and assumes the boy cannot hear the melody. Which observation most directly challenges that assumption?",
+        "correct": "On playback he reliably identifies the intervals he missed.",
+        "distractors": [
+          "He can recite the note names in order without listening to a take.",
+          "He reaches both end notes once when someone else doubles his line.",
+          "He repeats the rhythm correctly while the melody is played for him."
+        ],
+        "explain": "Accurate judgments on playback show the singer can hear the error. Temporary vocal instability can affect what he produces.",
+        "explainZh": "回放时能稳定听出唱错的音程，说明听辨能力存在。唱出来仍偶有破音，可以是发声尚不稳定。",
+        "guideItems": [2, 28, 39, 94],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Tension & Breath Coordination",
+    "questions": [
+      {
+        "q": "A singer holds the jaw rigid to keep a vowel steady. Where else does the guide say tension may build?",
+        "correct": "In the neck and around the larynx",
+        "distractors": [
+          "Primarily in the lower ribs during inhalation",
+          "Only at the point where the teeth meet",
+          "Exclusively in the lips during the next consonant"
+        ],
+        "explain": "Jaw tension can spread to the neck and laryngeal area, adding effort during singing.",
+        "explainZh": "下颌紧张常牵连颈部和喉部，可能让发声更加费力。",
+        "guideItems": [31, 41],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which set names three areas the guide asks singers to check for unnecessary tension?",
+        "correct": "Jaw, tongue, and neck",
+        "distractors": [
+          "Shoulders, elbows, and wrists",
+          "Ribs, diaphragm, and lungs",
+          "Chest, hips, and knees"
+        ],
+        "explain": "The jaw, tongue, and neck are highlighted as frequent sites of unnecessary singing tension.",
+        "explainZh": "提纲特别指出，下颌、舌和颈部都是演唱时容易出现多余紧张的部位。",
+        "guideItems": [41],
+        "difficulty": "easy"
+      },
+      {
+        "q": "During a sustained vowel, a singer's neck tightens and the tone becomes pinched. Which statement fits these observations?",
+        "correct": "Excess neck tension can make the tone sound strained.",
+        "distractors": [
+          "A pressed tone is the usual sound of a relaxed neck.",
+          "More neck effort always produces clearer resonance.",
+          "A stronger neck grip makes vibrato easier to sustain."
+        ],
+        "explain": "The guide associates excess neck tension with pressed, strained sound.",
+        "explainZh": "颈部额外用力常使声音有挤压感，发声听起来紧绷。",
+        "guideItems": [29, 40, 51],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which description of breath support includes the coordination needed for singing?",
+        "correct": "A steady outgoing airflow managed by coordinated muscular activity",
+        "distractors": [
+          "An unmoving chest and a held breath throughout the phrase",
+          "A separate burst of air on every syllable",
+          "A lifted shoulder position maintained until the cutoff"
+        ],
+        "explain": "Support involves organized muscular work that meters the airflow through the sung phrase.",
+        "explainZh": "气息支持需要肌肉协调工作，在演唱过程中稳定地调节呼气。",
+        "guideItems": [76, 80, 86, 93],
+        "difficulty": "easy"
+      },
+      {
+        "q": "What does the guide suggest checking early when a singer notices excess effort?",
+        "correct": "Posture and body alignment",
+        "distractors": [
+          "The loudest dynamic the singer can sustain",
+          "The highest pitch reached in the previous rehearsal",
+          "The precise length of consonants at the final cutoff"
+        ],
+        "explain": "Good alignment is one of the first defenses against unnecessary muscular tension.",
+        "explainZh": "身体姿势和排列是首先可以检查的因素，合适的姿势有助于减少多余的肌肉紧张。",
+        "guideItems": [43, 77],
+        "difficulty": "easy"
+      },
+      {
+        "q": "In the guide's example of stretching the throat muscles, what is the intended purpose?",
+        "correct": "Reducing pharyngeal constriction",
+        "distractors": [
+          "Increasing the weight of the chest register",
+          "Narrowing the mouth opening for straw phonation",
+          "Extending the duration of the final consonant"
+        ],
+        "explain": "The guide presents its throat-stretch example as a way of addressing constriction in the pharynx.",
+        "explainZh": "原提纲中的咽部伸展例子针对的是咽部收紧（pharyngeal constriction）。",
+        "guideItems": [42],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Trying for a brighter sound, a student squeezes the throat. The tone becomes pressed and the phrase takes more effort. Which change best fits the evidence?",
+        "correct": "Let the throat release and listen again for brightness.",
+        "distractors": [
+          "Keep the throat set and add more breath pressure for brilliance.",
+          "Keep the same grip and raise the volume until the tone brightens.",
+          "Use the pressed quality as the model for a brighter resonance."
+        ],
+        "explain": "A pressed sound and increased effort both fit excess tension. Throat squeezing is an inefficient way to seek bright resonance.",
+        "explainZh": "声音挤、耗力多，均与多余紧张相符。要寻找明亮共鸣，应先放开喉部挤压。",
+        "guideItems": [29, 30, 40, 51],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer interprets 'release tension' as 'stop all muscular work' and loses steady airflow. Which correction preserves the goal?",
+        "correct": "Keep the coordinated effort that meters the breath and let unnecessary gripping go.",
+        "distractors": [
+          "Hold the breath to replace the lost muscular coordination.",
+          "Tighten the jaw so it can regulate the outgoing air.",
+          "Relax all supporting muscles fully before each note ends."
+        ],
+        "explain": "Efficient singing uses coordinated body and breath activity. Releasing excess tension still leaves useful muscular work in place.",
+        "explainZh": "释放多余紧张后，管理气流所需的肌肉仍应协调工作。完全撤掉支持会让气流失去控制。",
+        "guideItems": [70, 76, 86, 93],
+        "difficulty": "hard"
+      },
+      {
+        "q": "The jaw locks at every entrance. Neck tightness follows, although the singer starts each phrase in good alignment. Which change addresses the first event in that sequence?",
+        "correct": "Release the jaw before the entrance and check the neck again.",
+        "distractors": [
+          "Wait until the neck tightens, then repeat at the same jaw setting.",
+          "Change the key while keeping the original jaw position at every entrance.",
+          "Take a larger breath and keep the jaw fixed to stabilize the vowel."
+        ],
+        "explain": "The jaw tightens first, and the guide describes a jaw-to-neck tension link. Changing the earliest event tests that connection directly.",
+        "explainZh": "最先发生的是下颌锁紧。先松开下颌再观察颈部，可以直接检验这条紧张传递关系。",
+        "guideItems": [31, 41, 48],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer repeats the same phrase twice at the same pitch and volume. With less muscular gripping, the sound is freer and the singer tires later. Which change best explains both observations?",
+        "correct": "Less unnecessary tension helped both resonance and endurance.",
+        "distractors": [
+          "A change to a lower tessitura made the notes more sustainable.",
+          "The singer used more volume to compensate for increasing fatigue.",
+          "The written line became easier because its pitch range narrowed."
+        ],
+        "explain": "Excess tension can impair tone quality and endurance. Reducing it can affect both without changing the musical demands.",
+        "explainZh": "音高、音量不变，紧张减轻后音色更自由、耐力也更好，这两点都符合提纲对多余紧张的描述。",
+        "guideItems": [29, 51, 70],
+        "difficulty": "hard"
+      },
+      {
+        "q": "At home a singer's phrase is free, but before an audition the neck tightens and vibrato becomes less free. What connection in the guide fits this pattern?",
+        "correct": "Stress can increase muscular tension, which can interfere with vibrato.",
+        "distractors": [
+          "Reduced vibrato at the audition shows that the written pitch was too high.",
+          "Greater neck effort should restore the freedom of the vibrato.",
+          "The new room changes the singer's comfortable tessitura permanently."
+        ],
+        "explain": "Stress can contribute to tension. Vibrato is one of the aspects of singing that excess tension can disturb.",
+        "explainZh": "紧张情绪可能增加肌肉紧张，多余肌张力又可能干扰颤音。情境中观察到的先后变化符合这条联系。",
+        "guideItems": [29, 56],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A student sings with a tight jaw and speaks between takes with the same jaw grip. Which practice decision follows from that observation?",
+        "correct": "Notice and release the shared habit in both speaking and singing.",
+        "distractors": [
+          "Practice only new vowels and keep the speaking habit as it is.",
+          "Use the speaking jaw grip as the target for every sung vowel.",
+          "Change the piece's key before examining either use of the voice."
+        ],
+        "explain": "The same pattern appears in both tasks. The guide notes that speaking habits can carry over into singing technique.",
+        "explainZh": "说话、唱歌时都出现相同的下颌紧张，说明有必要在两种用声情境下都检查这个习惯。",
+        "guideItems": [31, 41, 82],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Warm-ups & SOVT",
+    "questions": [
+      {
+        "q": "Rehearsal opens with shoulder mobility and an alignment check. Which step of the warm-up is the group doing?",
+        "correct": "Physical preparation",
+        "distractors": [
+          "Register extension",
+          "Repertoire practice",
+          "Vocal cool-down"
+        ],
+        "explain": "The recommended warm-up begins by physically preparing the body for singing.",
+        "explainZh": "活动肩部、检查姿势，属于热身开始时的身体准备。",
+        "guideItems": [43, 46, 77],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which exercise in the guide specifically targets the shoulders and upper back?",
+        "correct": "Shoulder Rolls",
+        "distractors": [
+          "Jaw Release",
+          "Silent Breath",
+          "Rib Expansion Exercise"
+        ],
+        "explain": "The guide pairs Shoulder Rolls with releasing tension in the shoulders and upper back.",
+        "explainZh": "肩部绕环（Shoulder Rolls）的主要目的，是释放肩部和上背部的紧张。",
+        "guideItems": [46],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A teacher asks students to notice an inhalation without making a sound. Which exercise are they doing?",
+        "correct": "Silent Breath",
+        "distractors": [
+          "Hissing Exercise",
+          "Straw Phonation",
+          "Jaw Release"
+        ],
+        "explain": "Silent Breath directs attention to the act of breathing and develops breath awareness.",
+        "explainZh": "Silent Breath 通过安静地吸气，让人觉察自己的呼吸动作。",
+        "guideItems": [47],
+        "difficulty": "easy"
+      },
+      {
+        "q": "What movement should a singer notice during the inhalation in the Rib Expansion Exercise?",
+        "correct": "The lower ribs widening",
+        "distractors": [
+          "The jaw moving forward",
+          "The shoulders rising toward the ears",
+          "The tongue pressing backward"
+        ],
+        "explain": "The stated purpose of this exercise is lower-rib expansion during inhalation.",
+        "explainZh": "Rib Expansion Exercise 关注吸气时下部肋骨向外扩张。",
+        "guideItems": [50],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which warm-up asks the singer to meter an exhalation on a long unvoiced sound?",
+        "correct": "Sustaining a steady 'ssss'",
+        "distractors": [
+          "Singing a scale through a straw",
+          "Rolling the shoulders during an inhalation",
+          "Releasing the jaw before a vowel"
+        ],
+        "explain": "The Hissing Exercise uses a sustained hiss to practice controlling outgoing airflow.",
+        "explainZh": "嘶声练习用持续、均匀的清音「ssss」来练习控制呼出的气流。",
+        "guideItems": [45, 86],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A singer produces a pitched hum-like sound through a narrow straw. What makes this a semi-occluded vocal tract (SOVT) exercise?",
+        "correct": "The outlet of the vocal tract is partly narrowed while the folds vibrate.",
+        "distractors": [
+          "The singer stops the air completely while holding the note.",
+          "The exercise is performed before the first piece of music.",
+          "The note occurs in the middle of the singer's range."
+        ],
+        "explain": "Semi-occlusion refers to the narrowed outlet during phonation. Straw phonation is the guide's example.",
+        "explainZh": "SOVT 是半闭合声道练习。用吸管发声时声带在振动，而声道出口部分收窄。",
+        "guideItems": [44, 49, 71],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Why does a teacher use gentle back pressure during a voiced straw exercise?",
+        "correct": "To help the vocal folds vibrate more efficiently",
+        "distractors": [
+          "To replace vocal fold vibration with noise from the straw",
+          "To stop the outgoing air for the duration of a note",
+          "To make the throat provide the resistance by squeezing"
+        ],
+        "explain": "The partial narrowing creates gentle back pressure that can support efficient vibration with less stress on the folds.",
+        "explainZh": "部分收窄的出口产生轻柔的回压，有助于声带更高效地振动并减轻负担。",
+        "guideItems": [33, 53, 87],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A class starts with the hardest passage, then stretches and finishes with easy scales. It wants to use the same activities as a warm-up. Which order better fits the guide?",
+        "correct": "Physical preparation, easy scales, demanding passage",
+        "distractors": [
+          "Demanding passage, easy scales, physical preparation",
+          "Easy scales, demanding passage, physical preparation",
+          "Physical preparation, demanding passage, easy scales"
+        ],
+        "explain": "Physical work prepares the body first. Easy vocal work then builds toward the greater demands of repertoire.",
+        "explainZh": "先准备身体，再从容易的发声练习逐步过渡到高要求段落，让负荷有次序地增加。",
+        "guideItems": [43, 52, 54, 74, 92],
+        "difficulty": "hard"
+      },
+      {
+        "q": "One student blows air silently through a straw. Another sings a steady pitch through an identical straw. Which observation distinguishes straw phonation from simply blowing?",
+        "correct": "The second student's vocal folds are vibrating to make a tone.",
+        "distractors": [
+          "The first student can feel air leaving the straw.",
+          "Both students use straws with the same opening.",
+          "Both students keep time for the same number of beats."
+        ],
+        "explain": "Phonation means producing voice. A narrowed outlet alone does not turn silent airflow into voiced straw practice.",
+        "explainZh": "Phonation 指发声。用同一根吸管可以只吹气，也可以边出声边送气。后者才有此练习要求的声带振动。",
+        "guideItems": [44, 49, 53, 71],
+        "difficulty": "hard"
+      },
+      {
+        "q": "During the hiss, a singer releases a large burst of air and the 'ssss' dies away almost immediately. Which second attempt would best demonstrate the purpose of this exercise?",
+        "correct": "An even hiss maintained through the exhalation",
+        "distractors": [
+          "A louder opening burst with the same fast decay",
+          "A higher sung pitch at the end of the hiss",
+          "A silent breath held for the same number of seconds"
+        ],
+        "explain": "The target is control of outgoing airflow. An even hiss makes that control audible.",
+        "explainZh": "这一题考呼气控制。持续均匀的嘶声能让人直接听见气流是否平稳。",
+        "guideItems": [45, 86],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A student wants to notice the inhalation first and then practice controlling the exhalation. Which pair of exercises meets those aims in that order?",
+        "correct": "Silent Breath, then Hissing Exercise",
+        "distractors": [
+          "Hissing Exercise, then Silent Breath",
+          "Shoulder Rolls, then Jaw Release",
+          "Jaw Release, then Shoulder Rolls"
+        ],
+        "explain": "Silent Breath focuses attention on breathing in. The sustained hiss gives the student something audible to regulate on the way out.",
+        "explainZh": "先用 Silent Breath 感受吸气，再用持续嘶声听自己能否平稳呼出，顺序与两项目标一致。",
+        "guideItems": [45, 47],
+        "difficulty": "hard"
+      },
+      {
+        "q": "The shoulders feel free after several rolls, yet the lower ribs barely move when a singer breathes in. Which next exercise best addresses the remaining goal?",
+        "correct": "Rib Expansion Exercise",
+        "distractors": [
+          "Another set of Shoulder Rolls",
+          "Jaw Release",
+          "A sustained hiss without attending to inhalation"
+        ],
+        "explain": "The shoulder exercise addressed one region. The remaining observation concerns lower-rib movement during inhalation.",
+        "explainZh": "肩部已经放松，剩下要观察的是吸气时下部肋骨的活动，适合用肋骨扩张练习。",
+        "guideItems": [46, 50],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A choir repeats a five-note warm-up daily but rushes through it. Which change would give the same notes a clear instructional purpose?",
+        "correct": "Tune the final chord and agree on a sustained vowel.",
+        "distractors": [
+          "Add extra repetitions, with completion as the only criterion.",
+          "Raise the tempo on each pass, regardless of vowel or pitch.",
+          "Test only the top note and restart as soon as it is reached."
+        ],
+        "explain": "A warm-up can reinforce a technical or ensemble skill. A specific listening task trains blend and intonation in the familiar pattern.",
+        "explainZh": "给熟悉的音型设定可听见的目标，如统一元音、调准末尾和弦，热身就同时训练了融合与音准。",
+        "guideItems": [10, 32, 59, 83, 88],
+        "difficulty": "hard"
+      },
+      {
+        "q": "Two classes use the same easy, moderate, and demanding exercises for the same time. One builds from easy to demanding and the other starts at the maximum demand. Which conclusion follows from the guide?",
+        "correct": "The first sequence lets the voice approach the peak workload gradually.",
+        "distractors": [
+          "The two sequences are equivalent because the exercises are identical.",
+          "The second sequence builds workload more gradually because its first exercise is hard.",
+          "Sequence matters only when the classes use different exercises."
+        ],
+        "explain": "Reordering the same tasks changes when the highest load occurs. Gradual progression is part of how the warm-up prepares the voice.",
+        "explainZh": "项目和总时长相同，最高负荷出现的时机仍不同。从易到难使嗓音在要求最高时已有准备。",
+        "guideItems": [52, 54, 74, 92],
+        "difficulty": "hard"
+      }
+    ]
+  },
+  {
+    "unit": "Vocal Health & Recovery",
+    "questions": [
+      {
+        "q": "Which rehearsal note records a possible sign of vocal fatigue?",
+        "correct": "'My sound has become hoarse and the usual notes take more effort.'",
+        "distractors": [
+          "'I can sustain the phrase with less effort today.'",
+          "'My clearest notes are easier to repeat today.'",
+          "'I can sing the same passage more flexibly today.'"
+        ],
+        "explain": "Hoarseness, a reduced usable range, and increased effort are signs of fatigue listed in the guide.",
+        "explainZh": "提纲列出的疲劳表现包括声音变哑、可用音域缩窄，以及唱相同音符更费力。",
+        "guideItems": [67, 73],
+        "difficulty": "easy"
+      },
+      {
+        "q": "After a demanding but comfortable rehearsal, which pair of habits does the guide recommend for recovery?",
+        "correct": "A gentle cool-down and vocal rest",
+        "distractors": [
+          "One more maximum-volume run and prolonged whispering",
+          "Range testing and another full rehearsal",
+          "Skipping breaks and saving all recovery for the weekend"
+        ],
+        "explain": "The guide recommends cooling down and allowing recovery after heavy voice use.",
+        "explainZh": "一次用声量大的排练结束后，提纲建议温和地做收声练习，并留出休声恢复的时间。",
+        "guideItems": [68, 89],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which route best describes how drinking water supports vocal-fold hydration?",
+        "correct": "Water is absorbed and reaches body tissues through the bloodstream.",
+        "distractors": [
+          "Swallowed water flows over the vocal folds on its way to the stomach.",
+          "Water passes from the lips directly into the vibrating edges of the folds.",
+          "The mouth stores water and releases it onto the folds at each onset."
+        ],
+        "explain": "Systemic hydration develops over time after absorption. Swallowed water normally travels down the esophagus.",
+        "explainZh": "饮水经食管进入消化道，吸收后通过血液供应组织。声带获得全身性补水需要时间。",
+        "guideItems": [34, 69, 75],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Which statement about moderate caffeine intake agrees with the study guide?",
+        "correct": "For most singers, a moderate amount does not cause significant dehydration.",
+        "distractors": [
+          "Any amount dehydrates every singer to the same degree.",
+          "Moderate caffeine causes the same fluid loss in all singers.",
+          "Caffeine dehydrates trained voices more than untrained voices."
+        ],
+        "explain": "The guide qualifies the claim by both amount and population. It refers to moderate consumption in most singers.",
+        "explainZh": "提纲限定的是「适量」和「多数人」，其结论是通常不会造成显著脱水。",
+        "guideItems": [35],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Why does the guide include alcohol in a discussion of vocal hygiene?",
+        "correct": "It can contribute to dehydration and affect performance.",
+        "distractors": [
+          "It restores the vocal folds' hydration as soon as it is swallowed.",
+          "It offsets the effect of a long rehearsal on the singing voice.",
+          "It serves the same recovery function as rest after heavy use."
+        ],
+        "explain": "Alcohol is discussed as a lifestyle factor that can affect hydration and singing.",
+        "explainZh": "提纲把酒精列为生活方式因素，因为它可能促成脱水并影响演唱状态。",
+        "guideItems": [55, 84, 100],
+        "difficulty": "easy"
+      },
+      {
+        "q": "A professional singer is preparing for a surgical consultation. What information does the guide say to volunteer?",
+        "correct": "That the voice is an essential part of the singer's work",
+        "distractors": [
+          "Only the name of the singer's last concert",
+          "Only the highest pitch the singer reached that week",
+          "Only the size of the choir in which the singer works"
+        ],
+        "explain": "The guide advises professional voice users to tell the surgical team about their occupational voice demands.",
+        "explainZh": "提纲建议主动向手术团队说明自己是职业用声者，让团队了解工作对嗓音的要求。",
+        "guideItems": [58],
+        "difficulty": "easy"
+      },
+      {
+        "q": "Late in an extra rehearsal a singer becomes very hoarse and ordinary notes take increasing effort. The director proposes one more full-volume run to build stamina. Which response fits the fatigue signs?",
+        "correct": "Stop the demanding singing and allow vocal rest.",
+        "distractors": [
+          "Repeat the passage more loudly to restore the lost range.",
+          "Continue as long as the singer can still reach the lowest note.",
+          "Replace the run with prolonged whispering of the whole program."
+        ],
+        "explain": "Hoarseness and rising effort are signs of fatigue. The guide advises giving a severely fatigued voice time to recover.",
+        "explainZh": "沙哑和用力增加都是疲劳信号。明显疲劳时应停止高负荷演唱，给嗓音恢复的时间。",
+        "guideItems": [57, 67, 68, 73, 89],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer feels less thirsty after a sip just before the first note and assumes the vocal folds have already been rehydrated. Which detail changes that interpretation?",
+        "correct": "Relief in the mouth can precede tissue hydration through the bloodstream.",
+        "distractors": [
+          "A sip instantly reaches the vocal folds if it is taken while standing.",
+          "Water directly coats the folds only when swallowed slowly.",
+          "Less thirst proves that vocal range has already returned to normal."
+        ],
+        "explain": "A change in how the mouth feels can be immediate. The guide describes systemic hydration of the folds as a process that takes time.",
+        "explainZh": "口腔很快感到湿润，与组织已经补足水分是两回事。饮水吸收后仍需通过血液到达组织。",
+        "guideItems": [34, 69, 75],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A singer has a morning rehearsal, gives a long spoken presentation, and sings again in the evening. Which plan best accounts for the whole day's voice use?",
+        "correct": "Include vocal breaks around both the speaking and singing commitments.",
+        "distractors": [
+          "Count only the minutes spent on pitched singing when planning breaks.",
+          "Treat the presentation as vocal rest because it contains no melody.",
+          "Save all breaks for the evening regardless of how the voice feels."
+        ],
+        "explain": "Speaking also uses the voice. A schedule that considers both kinds of use leaves opportunities for recovery.",
+        "explainZh": "长时间讲话也在用嗓。把讲话和演唱都计入当天用声负担，才能合理安排休声。",
+        "guideItems": [68, 82, 84, 89],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A student carefully warms up but regularly sings on through severe fatigue. Which change would make the routine serve the course's long-term goal?",
+        "correct": "Keep the technical preparation and add recovery when fatigue develops.",
+        "distractors": [
+          "Lengthen the warm-up so breaks are no longer needed.",
+          "Use the same workload every day regardless of changes in the voice.",
+          "Judge vocal health only by whether the final note can be reached."
+        ],
+        "explain": "Long-term vocal health depends on both efficient technique and habits that allow the voice to recover.",
+        "explainZh": "有效热身只是其中一环。要长期健康用声，疲劳时也需要减轻负荷并恢复。",
+        "guideItems": [57, 60, 68, 84, 85, 95],
+        "difficulty": "hard"
+      },
+      {
+        "q": "A student bans all tea after reading about dehydration but assumes alcohol is harmless to performance. Which comparison follows the guide most closely?",
+        "correct": "Moderate caffeine usually has little dehydrating effect, while alcohol can contribute to dehydration.",
+        "distractors": [
+          "Any caffeine is substantially dehydrating, while alcohol matters only after unusually long rehearsals.",
+          "Either drink directly lubricates the vocal folds, provided the singer takes small sips between songs.",
+          "The assessment depends mainly on which drink briefly relieves the singer's feeling of a dry mouth."
+        ],
+        "explain": "The guide makes a qualified statement about moderate caffeine and identifies alcohol as a possible contributor to dehydration.",
+        "explainZh": "提纲对适量咖啡因给出了有条件的判断，同时指出酒精可能促成脱水。两者不能用同一条绝对规则概括。",
+        "guideItems": [35, 55],
+        "difficulty": "hard"
+      },
+      {
+        "q": "After several long rehearsals a singer's usual high notes take effort and the voice sounds hoarse. A classmate immediately assigns a lower voice type. What does the evidence support checking first?",
+        "correct": "Whether fatigue is temporarily limiting the usable range",
+        "distractors": [
+          "Whether one missed high note defines the permanent voice type",
+          "Whether the choir currently has an opening in the lower section",
+          "Whether a change of musical style would establish a new voice type"
+        ],
+        "explain": "Hoarseness and increasing effort after heavy use match the guide's fatigue signs. Classification requires a broader assessment of the voice.",
+        "explainZh": "连续排练后同时出现沙哑、费力和音域缩窄，先考虑疲劳。判定声种需要在合适状态下综合评估。",
+        "guideItems": [5, 67, 73, 78, 90],
+        "difficulty": "hard"
+      }
+    ]
+  }
+]

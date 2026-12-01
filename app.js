@@ -22,6 +22,8 @@
   };
   const DIFFICULTY_LABELS = { easy: "Easy", hard: "Hard", mixed: "Mixed" };
 
+  const bankLoads = new Map();
+  let guide = "1";
   let bank = [];
   const $ = (id) => document.getElementById(id);
   const screens = { start: $("screen-start"), quiz: $("screen-quiz"), result: $("screen-result") };
@@ -80,7 +82,8 @@
   }
 
   function bestKey(level, size) {
-    return `${BEST_KEY}-${level}-${size}`;
+    const prefix = guide === "1" ? BEST_KEY : `${BEST_KEY}-guide${guide}`;
+    return `${prefix}-${level}-${size}`;
   }
 
   function loadBest(level, size) {
@@ -104,8 +107,16 @@
   }
 
   function renderPool() {
+    $("difficulty-note").textContent = guide === "2" && difficulty === "hard"
+      ? "Apply the study guide to rehearsal and performance situations."
+      : DIFFICULTIES[difficulty];
+    if (!bank.length) {
+      $("bank-size").textContent = "…";
+      $("size-options").replaceChildren();
+      $("best-line").hidden = true;
+      return;
+    }
     $("bank-size").textContent = pool().length;
-    $("difficulty-note").textContent = DIFFICULTIES[difficulty];
     renderSizes();
     renderBest();
   }
@@ -150,6 +161,16 @@
     $("btn-fwd").disabled = view >= max;
   }
 
+  function explanationHtml(item) {
+    const lines = [esc(item.explain || "")];
+    if (item.explainZh) lines.push(`<span lang="zh-Hans">${esc(item.explainZh)}</span>`);
+    if (item.guideItems) {
+      const references = item.guideItems.map((n) => `Q${n}`).join(", ");
+      lines.push(`<small>Study Guide 2 · ${esc(references)}</small>`);
+    }
+    return lines.join("<br>");
+  }
+
   function paintAnswer(chosen) {
     const item = quiz[view];
     const ok = chosen === item.answerIndex;
@@ -162,7 +183,7 @@
     const fb = $("feedback");
     fb.className = "feedback " + (ok ? "good" : "bad");
     $("feedback-title").textContent = ok ? "Correct" : `Not quite — the answer is ${LETTERS[item.answerIndex]}`;
-    $("feedback-text").textContent = item.explain || "";
+    $("feedback-text").innerHTML = explanationHtml(item);
     fb.hidden = false;
     $("btn-next").hidden = false;
   }
@@ -248,13 +269,21 @@
           <p>${esc(item.q)}</p>
           <div class="yours">Your answer: ${esc(item.options[chosen])}</div>
           <div class="right">Correct: ${esc(item.correct)}</div>
-          <div class="why">${esc(item.explain || "")}</div>
+          <div class="why">${explanationHtml(item)}</div>
         </div>`)
       .join("");
 
     show("result");
   }
 
+  $("guide-options").addEventListener("change", (e) => {
+    const id = e.target.value;
+    const url = new URL(window.location.href);
+    if (id === "1") url.searchParams.delete("guide");
+    else url.searchParams.set("guide", id);
+    history.replaceState(null, "", url);
+    selectGuide(id);
+  });
   $("difficulty-options").addEventListener("change", (e) => {
     difficulty = e.target.value;
     renderPool();
@@ -281,28 +310,43 @@
     else if (e.key === "Enter" && answers[view] !== undefined && e.target.tagName !== "BUTTON") { e.preventDefault(); next(); }
   });
 
-  async function loadBank() {
-    const files = await Promise.all(
-      UNITS.map((_, i) =>
-        fetch(`data/unit${i + 1}.json`).then((r) => {
-          if (!r.ok) throw new Error(`data/unit${i + 1}.json: HTTP ${r.status}`);
-          return r.json();
-        })
-      )
-    );
+  async function fetchQuestions(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+    return response.json();
+  }
+
+  async function loadBank(id) {
+    if (id === "2") {
+      const topics = await fetchQuestions("data/guide2.json");
+      return topics.flatMap(({ unit, questions }) => questions.map((item) => ({ ...item, unit })));
+    }
+    const files = await Promise.all(UNITS.map((_, i) => fetchQuestions(`data/unit${i + 1}.json`)));
     return files.flatMap((items, i) => items.map((item) => ({ ...item, unit: UNITS[i] })));
   }
 
-  $("btn-start").disabled = true;
-  loadBank()
-    .then((items) => {
+  async function selectGuide(id) {
+    guide = id;
+    bank = [];
+    $("load-error").hidden = true;
+    $("btn-start").disabled = true;
+    renderStart();
+    if (!bankLoads.has(id)) bankLoads.set(id, loadBank(id));
+    try {
+      const items = await bankLoads.get(id);
+      if (guide !== id) return;
       bank = items;
       $("btn-start").disabled = false;
       renderStart();
-    })
-    .catch((err) => {
+    } catch (err) {
+      bankLoads.delete(id);
+      if (guide !== id) return;
       console.error(err);
       $("load-error").hidden = false;
-      show("start");
-    });
+    }
+  }
+
+  const initialGuide = new URLSearchParams(window.location.search).get("guide") === "2" ? "2" : "1";
+  document.querySelector(`input[name="guide"][value="${initialGuide}"]`).checked = true;
+  selectGuide(initialGuide);
 })();

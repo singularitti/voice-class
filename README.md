@@ -1,10 +1,11 @@
 # Voice Class Quiz
 
-A static practice-quiz site for *Vocal Technique* (Davids & LaTour, 2nd ed.), Chapters 1–8.
+A static practice-quiz site for two Voice Class study guides.
 
-- 300-question bank: 200 longer **hard** questions (25 per unit, from the study guide and the textbook) and 100 short **easy** questions (one per study-guide item in `Quiz1.md`).
+- **Guide 1 · Chapters 1–8** has 100 easy and 200 hard questions drawn from the first study guide and *Vocal Technique* (Davids & LaTour, 2nd ed.).
+- **Guide 2 · Weeks 6–9** has 50 knowledge checks and 50 rehearsal scenarios across eight topics. After each answer, the site shows English and Chinese explanations and the corresponding question numbers in the class guide. Open the site with `?guide=2` to start with this bank selected.
 - Choose a difficulty (Easy, Hard, or Mixed) and a length (25, 50, 100, or all); questions are drawn at random, option order is reshuffled, and correct answers are spread evenly across A–D.
-- Instant feedback with an explanation, per-unit breakdown, and a review of missed questions. Best score (per difficulty and quiz length) is stored in `localStorage`.
+- Instant feedback with an explanation, per-unit breakdown, and a review of missed questions. Best scores are stored in `localStorage` for each guide, difficulty, and quiz length.
 
 ## Local preview
 
@@ -12,7 +13,7 @@ Questions are loaded with `fetch()`, so serve the folder (opening `index.html` d
 
 ## Editing questions
 
-Edit `data/unit1.json` … `data/unit8.json` directly; the page reads them at load time. Each question has `"difficulty": "easy"` or `"hard"`. Unit titles are listed in `app.js`.
+Guide 1 uses `data/unit1.json` through `data/unit8.json` and the unit titles in `app.js`. Guide 2 uses `data/guide2.json`, grouped by topic. Its `guideItems` numbers refer to the original class guide. Both banks use the same question, answer, distractor, explanation, and difficulty fields.
 
 ## Deploying on GitHub Pages
 
